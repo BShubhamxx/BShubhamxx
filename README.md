@@ -9,6 +9,7 @@
 
 • I’m currently learning **AI/ML & DSA**  
 • Ask me about **Linux Specially Fedora & Coding**  
+• [**View my portfolio**](https://shubh.lol/)
 
 <!-- </div>
 <h3 align="center">Connect with me:</h3>
